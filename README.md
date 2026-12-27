@@ -7,7 +7,29 @@ Give **Claude Code**, **Cursor**, **Windsurf**, and **Cline** one-key access to 
 
 ---
 
-## Quick Start (`npx` — Works Immediately from GitHub)
+## Zero-Install Remote MCP (`https://vand.app/mcp`)
+
+Connect directly with **no local installation** via Streamable HTTP (`vand_list_models` and `vand_live_benchmark` work immediately without an API key; add `Authorization: Bearer sk-...` to invoke chat, image, video, and music tools):
+
+```bash
+# Claude Code (one-liner)
+claude mcp add --transport http vand https://vand.app/mcp --header "Authorization: Bearer sk-your-vand-api-key"
+```
+
+```json
+{
+  "mcpServers": {
+    "vand-ai": {
+      "url": "https://vand.app/mcp",
+      "headers": {
+        "Authorization": "Bearer sk-your-vand-api-key"
+      }
+    }
+  }
+}
+```
+
+## Quick Start (`npx` — Local Stdio from GitHub)
 
 Add to your MCP client config (`~/.claude/settings.json`, Cursor `.cursor/mcp.json`, or Windsurf `mcp_config.json`):
 
