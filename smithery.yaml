@@ -1,0 +1,22 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      vandApiKey:
+        type: string
+        title: VAND AI API Key
+        description: Optional for vand_list_models; required for generation tools. Claim ¥5 free trial at https://vand.app/register?promo=CHUHAI-AI
+      vandBaseUrl:
+        type: string
+        default: https://text-api.vand.app
+        title: VAND Gateway Base URL
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: ["-y", "github:koso-cc/vand-mcp-server"],
+      env: {
+        VAND_API_KEY: config.vandApiKey || "",
+        VAND_BASE_URL: config.vandBaseUrl || "https://text-api.vand.app"
+      }
+    })

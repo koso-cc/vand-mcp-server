@@ -1,0 +1,44 @@
+{
+  "name": "@vand-ai/mcp-server",
+  "version": "1.0.0",
+  "description": "Official MCP server for VAND AI — one-key multimodal AI gateway (Claude / GPT / Gemini / Seedance 2.6 Video / Nano Banana & Seedream Image / Suno Music) for Claude Code, Cursor, Windsurf, and Cline.",
+  "type": "module",
+  "bin": {
+    "vand-mcp": "./bin/vand-mcp.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node bin/vand-mcp.js",
+    "test": "node test/self-test.mjs",
+    "sync:models": "node scripts/sync-readme-models.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "vand-ai",
+    "claude-code",
+    "cursor",
+    "seedance",
+    "ai-video",
+    "ai-image",
+    "suno",
+    "llm-gateway"
+  ],
+  "homepage": "https://vand.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/koso-cc/vand-mcp-server.git"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,7 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["koso-cc"],
+  "name": "@vand-ai/mcp-server",
+  "description": "Multimodal AI MCP Server for Claude Code / Cursor / Windsurf via VAND AI (Claude, GPT, Gemini, Seedance 2.6 Video, Nano Banana & Seedream Image, Suno Music).",
+  "homepage": "https://vand.app"
+}
