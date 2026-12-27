@@ -65,6 +65,12 @@ Last synced: **2026-12-27** · **18** channel groups · **284** live models ([fu
 | `mimo-v2.5-pro` | 国模系列 | openai | See Model Plaza |
 <!-- MODEL_PLAZA_END -->
 
+## Try Online on Glama
+
+Browse `@vand-ai/mcp-server` tools, inspect its quality score, and test it directly online using [MCP Inspector](https://glama.ai/mcp/inspector) via our [Glama MCP Server Listing](https://glama.ai/mcp/servers/koso-cc/vand-mcp-server):
+
+[![VAND AI MCP server](https://glama.ai/mcp/servers/koso-cc/vand-mcp-server/badge)](https://glama.ai/mcp/servers/koso-cc/vand-mcp-server)
+
 ## Guides & Desktop Studio
 
 - Claude Code Direct Setup: https://vand.app/guides/claude-code
