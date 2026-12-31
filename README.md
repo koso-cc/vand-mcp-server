@@ -61,7 +61,7 @@ Add to your MCP client config (`~/.claude/settings.json`, Cursor `.cursor/mcp.js
 ## Live Model Plaza Snapshot (Auto-Synced Daily)
 
 <!-- MODEL_PLAZA_START -->
-Last synced: **2026-12-30** · **18** channel groups · **268** live models ([full catalog](https://vand.app/model-plaza)).
+Last synced: **2026-12-31** · **18** channel groups · **268** live models ([full catalog](https://vand.app/model-plaza)).
 
 | Model ID | Group | Platform | Reference Pricing |
 | --- | --- | --- | --- |
